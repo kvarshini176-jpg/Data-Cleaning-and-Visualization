@@ -1,0 +1,29 @@
+DATA CLEANING & VISUALIZATION PROJECT - RUN SUMMARY
+
+Dataset: Hotel Booking Demand
+Original rows: 119390
+Original columns: 32
+Exact duplicate rows removed: 31994
+Rows after duplicate removal: 87396
+ADR outliers detected by IQR: 2490
+ADR IQR lower bound: 0.00
+ADR IQR upper bound: 227.00
+Final rows: 87396
+Final columns: 35
+Remaining missing values: 0
+
+DATA-DRIVEN FINDINGS
+Most frequent hotel type: City Hotel
+Overall cancellation percentage: 27.49%
+Month with the most arrivals: August
+Country with the most bookings (excluding Unknown): PRT
+
+NOTES
+- Exact duplicate rows were removed.
+- Missing children values were replaced with the median.
+- Missing country values were labelled Unknown.
+- Missing agent/company identifiers were set to 0 to represent no recorded identifier.
+- Negative ADR values were treated as invalid and replaced using the median of non-negative ADR values.
+- ADR outliers were detected using the IQR rule. Original ADR was preserved and a capped
+  adr_capped column was added to reduce the influence of extreme values.
+- Review the generated charts and dataset before final submission.
